@@ -7,7 +7,7 @@
 - 대용량 트래픽과 동시성 처리를 진행했습니다.
     - 정리
         
-        [[MSA프로젝트 (feat. 스프링부트) ](https://www.notion.so/MSA-feat-a1222341766b4249b9b8c358ace989b3?pvs=21)](https://www.notion.so/MSA-feat-a1222341766b4249b9b8c358ace989b3?pvs=21)
+        [[MSA프로젝트 (feat. 스프링부트) ](https://github.com/f-lab-edu/everyCommerce/wiki/MSA%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-(feat.-%EC%8A%A4%ED%94%84%EB%A7%81%EB%B6%80%ED%8A%B8))
         
         [[프로젝트 구조와 기능 설명](https://www.notion.so/989a91309ad8413f92168595fe785e45?pvs=21)](https://www.notion.so/989a91309ad8413f92168595fe785e45?pvs=21)
         
